@@ -1,0 +1,11 @@
+# dsh-train-refund · 火车票退改费
+
+## 工具
+
+- `train_refund`：火车票退改费：按参数精确计算，返回详细结果。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-train-refund
+```
